@@ -1,0 +1,8 @@
+# Local environment and generated files
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Generated search index artifacts
+data/vector_store/chroma_db/
